@@ -22,7 +22,8 @@
    "Job",
    "Ps",
    "Prov",
-   "Eccl"
+   "Eccl",
+   "Song"
   ]
  },
  "nr": {
@@ -48,7 +49,8 @@
    "Job",
    "Ps",
    "Prov",
-   "Eccl"
+   "Eccl",
+   "Song"
   ]
  },
  "xh": {
@@ -74,7 +76,8 @@
    "Job",
    "Ps",
    "Prov",
-   "Eccl"
+   "Eccl",
+   "Song"
   ]
  },
  "zu": {
@@ -100,7 +103,8 @@
    "Job",
    "Ps",
    "Prov",
-   "Eccl"
+   "Eccl",
+   "Song"
   ]
  },
  "nso": {
@@ -126,7 +130,8 @@
    "Job",
    "Ps",
    "Prov",
-   "Eccl"
+   "Eccl",
+   "Song"
   ]
  },
  "st": {
@@ -152,7 +157,8 @@
    "Job",
    "Ps",
    "Prov",
-   "Eccl"
+   "Eccl",
+   "Song"
   ]
  },
  "tn": {
@@ -178,7 +184,8 @@
    "Job",
    "Ps",
    "Prov",
-   "Eccl"
+   "Eccl",
+   "Song"
   ]
  },
  "ss": {
@@ -204,7 +211,8 @@
    "Job",
    "Ps",
    "Prov",
-   "Eccl"
+   "Eccl",
+   "Song"
   ]
  },
  "ve": {
@@ -230,7 +238,8 @@
    "Job",
    "Ps",
    "Prov",
-   "Eccl"
+   "Eccl",
+   "Song"
   ]
  },
  "ts": {
@@ -256,7 +265,8 @@
    "Job",
    "Ps",
    "Prov",
-   "Eccl"
+   "Eccl",
+   "Song"
   ]
  }
 }
